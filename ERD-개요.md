@@ -6,6 +6,9 @@
 
 - 링크: https://www.erdcloud.com/d/BskMhvccKkXKh9frz
 
+<img width="800" height="510" alt="스크린샷 2025-11-24 오후 5 43 17" src="https://github.com/user-attachments/assets/b256dbf0-f26d-4485-b591-7cce7469f00b" />
+
+
 ---
 
 # 설계 목적
