@@ -2,8 +2,9 @@
 
 # ERD 개요 (Entity Relationship Diagram Overview)
 
-이 문서는 모빌리티 배차 시스템(Mobility Dispatch System)의 핵심 데이터 구조를 정의한 ERD(Entity Relationship Diagram)를 설명합니다.  
-ERD는 서비스 내 데이터 흐름과 테이블 간 관계를 시각적으로 표현한 것으로, 전체 시스템의 기반이 되는 가장 중요한 데이터 아키텍처입니다.
+이 문서는 모빌리티 배차 시스템(Mobility Dispatch System)의 핵심 데이터 구조를 정의한 ERD(Entity Relationship Diagram)를 설명.
+
+- 링크: https://www.erdcloud.com/d/BskMhvccKkXKh9frz
 
 ---
 
